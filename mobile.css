@@ -1,0 +1,8 @@
+/* Mobile */
+@media (max-width: 768px) {
+  .container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
